@@ -12,17 +12,29 @@
 ---
 
 ## 📝 About Me
-I'm a Web Developer and AI Enthusiast with hands-on experience in building responsive web applications and exploring machine learning concepts. Passionate about combining clean UI/UX with intelligent backend logic to develop efficient and innovative solutions.<p align="">Visit My <a href="https://www.swarupkst.com/" target="_blank"><strong>Personal Website</strong></a> 
-</p>
+I'm a Computer Science and Engineering graduate with a strong interest in Software Engineering, Web Development and Artificial Intelligence. I have hands-on experience developing and deploying web applications, working with databases and providing IT infrastructure support.
+
+I enjoy building practical solutions, solving technical problems and exploring technologies that improve the way software is developed and delivered. I'm also interested in DevOps, Cloud Computing, Linux Administration and AI/ML, with a focus on continuously improving my engineering skills through real-world projects.
+
+<p align="left">   Visit My <a href="https://www.swarupkst.com/" target="_blank"><strong>Personal Website</strong></a> </p>
 
 ---
 
 ## 🔭 Current Activities
-- Learning **Advanced JavaScript, AI/ML**
-- Working on **Modern web & AI-based projects**
-- Exploring **AI automation**
-- Practicing **Problem Solving** on Codeforces
-- Goal **Build impactful and intelligent applications**
+💻 Building and improving Full-Stack Web Applications
+
+⚙️ Exploring DevOps, Cloud Computing and Linux Administration
+
+🤖 Learning and experimenting with Artificial Intelligence and Machine Learning
+
+🛠️ Working with PHP, JavaScript, React, Next.js and MySQL
+
+🖥️ Practicing Linux Server Management and Application Deployment
+
+📚 Improving software engineering fundamentals and problem-solving skills
+
+🎯 Working towards building reliable, scalable and practical software solutions
+
 ---
 
 
