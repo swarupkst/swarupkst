@@ -1,7 +1,7 @@
 <img width="1536" height="481" alt="Github banner" src="https://github.com/user-attachments/assets/fc23add3-73da-49a2-8e65-d4fe2e1a2461" />
 
 <h1 align="center">Hi 👋, I'm Swarup Biswas</h1>
-<h3 align="center">💻 Web Developer | 🤖 AI Enthusiast  </h3>
+<h3 align="center">💻 Software Engineer | 🤖 AI Enthusiast  </h3>
 
 <p align="center">
 📍 Dhaka, Bangladesh <br>
@@ -34,6 +34,21 @@ I enjoy building practical solutions, solving technical problems and exploring t
 📚 Improving software engineering fundamentals and problem-solving skills
 
 🎯 Working towards building reliable, scalable and practical software solutions
+
+---
+
+
+## 🎯 Areas of Interest
+
+Software Engineering & Full-Stack Development
+
+DevOps & Cloud Infrastructure
+
+Artificial Intelligence & Machine Learning
+
+Linux & System Administration
+
+Application Deployment & Maintenance
 
 ---
 
